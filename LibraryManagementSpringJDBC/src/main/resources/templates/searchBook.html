@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Search Books</title>
+</head>
+<body>
+<h2>Search Book Here</h2>
+
+<form th:action="@{/searchResult}" method="get">
+Enter category:
+<input type="text" name="category"/>
+
+<br><br>
+
+<button type="submit">Search</button>
+
+
+
+
+</form>
+ 
+
+
+<hr>
+
+<table border = "1">
+
+<tr>
+	    <th>Id</th>
+        <th>Title</th>
+        <th>Author</th>
+        <th>Category</th>
+        <th>Price</th>
+
+
+
+</tr>
+
+<tr th:each="book: ${books}">
+	<td th:text="${book.id}"></td>
+	<td th:text="${book.title}"></td>
+	<td th:text="${book.author}"></td>
+	<td th:text="${book.category}"></td>
+    <td th:text="${book.price}"></td>
+	
+
+
+
+</tr>
+
+</table>
+
+
+
+<hr>
+
+<a th:href="@{/addbooks}">Add Book</a>
+
+<br><br>
+
+<a th:href="@{/viewbooks}">View All Books</a>
+</body>
+</html>

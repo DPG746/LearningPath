@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Search Books</title>
+</head>
+<body>
+<h2>Search Book Here</h2>
+
+<form th:action="@{/searchstudents}" method="get">
+Enter course:
+<input type="text" name="course"/>
+
+<br><br>
+
+<button type="submit">Search</button>
+
+
+
+
+</form>
+ 
+
+
+<hr>
+
+<table border = "1">
+
+<tr>
+	    <th>Rollno</th>
+        <th>Name</th>
+        <th>Course</th>
+        <th>Fees</th>
+
+
+
+</tr>
+
+<tr th:each="s: ${students}">
+	<td th:text="${s.rollno}"></td>
+	<td th:text="${s.name}"></td>
+	<td th:text="${s.course}"></td>
+	<td th:text="${s.fees}"></td>
+	
+
+
+
+</tr>
+
+</table>
+
+
+
+<hr>
+
+<a th:href="@{/addstudents}">Add Students</a>
+
+<br><br>
+
+<a th:href="@{/viewstudents}">View All Students</a>
+</body>
+</html>

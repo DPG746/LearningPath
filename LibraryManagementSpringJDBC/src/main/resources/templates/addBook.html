@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Book Registration</title>
+</head>
+<body>
+
+<form th:action="@{/savebooks}" method="post">
+Enter id:
+	<input type="text" name="id" />
+
+<br><br>
+
+Enter Title:
+	<input type="text" name="title" />
+
+<br><br>
+
+Enter Author:
+
+    <input type="text" name="author" />
+
+<br><br>
+
+Enter Catogory:
+
+	<input type="text" name="category" />
+
+
+<br><br>
+Enter Price:
+
+	<input type="text" name="price" />
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<br><br>
+
+<a th:href="@{/viewbooks}">View Books</a>
+
+</body>
+</html>

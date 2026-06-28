@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>View Students</title>
+</head>
+<body>
+
+<h2>All Students</h2>
+
+<table border="1">
+
+<tr>
+	    <th>Rollno</th>
+        <th>Name</th>
+        <th>Course</th>
+        <th>Fees</th>
+
+
+</tr>
+
+<tr th:each="s: ${students}">
+	<td th:text="${s.rollno}"></td>
+	<td th:text="${s.name}"></td>
+	<td th:text="${s.course}"></td>
+	<td th:text="${s.fees}"></td>
+	
+
+
+</tr>
+
+</table>
+
+<br><br>
+
+<a th:href="@{/addstudents}">Add Students</a>
+
+<br><br>
+
+<a th:href="@{/search}">Search Students</a>
+
+<br><br>
+
+<a th:href="@{/delete}">Delete Students</a>
+
+</body>
+</html>

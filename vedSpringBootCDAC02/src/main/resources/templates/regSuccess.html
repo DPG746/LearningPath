@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Registration Successful</title>
+</head>
+<body>
+
+<h2>Registration Successful</h2>
+
+<a th:href="@{/studentRegAgain}">Add Again</a>
+
+<br><br>
+
+<h3>Registered Students</h3>
+
+<table border="1">
+
+    <tr>
+        <th>Roll No</th>
+        <th>Name</th>
+        <th>Course</th>
+    </tr>
+
+    <tr th:each="student : ${slist}">
+        <td th:text="${student.rn}"></td>
+        <td th:text="${student.name}"></td>
+        <td th:text="${student.course}"></td>
+    </tr>
+
+</table>
+
+</body>
+</html>

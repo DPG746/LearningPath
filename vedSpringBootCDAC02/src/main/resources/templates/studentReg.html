@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Reg</title>
+</head>
+<body>
+
+<h2>Student Reg</h2>
+
+<form th:action="@{/studentdata}" method="post">
+
+   RN:
+    <input type="text" name="srn"/>
+
+    <br><br>
+
+    Name: 
+    <input type="text" name="sname"/>
+
+    <br><br>
+
+
+    Course: 
+    <input type="text" name="scourse"/>
+
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>

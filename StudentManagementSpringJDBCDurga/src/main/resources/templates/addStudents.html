@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration</title>
+</head>
+<body>
+<h2>Add Students</h2>
+
+<form th:action="@{/savestudents}" method="post">
+
+Enter Id:
+<input type="number" name="rollno"/>
+<br><br>
+
+Enter Name:
+<input type="text" name="name" />
+<br><br>
+Enter Course:
+<input type="text" name="course" />
+<br><br>
+
+Enter Fees:
+<input type="text" name="fees" />
+<br><br>
+
+<button type="submit">Add Student </button>
+
+
+
+
+
+</form>
+
+<a th:href="@{/viewstudents}">View Books</a>
+
+
+
+</body>
+</html>

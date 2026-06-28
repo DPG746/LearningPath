@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>Delete Students</title>
+</head>
+<body>
+
+<h2>Delete Students</h2>
+
+<form th:action="@{/deletestudents}" method="get">
+
+Enter the id:
+	<input type="number" name="id">
+	
+	
+<br><br>
+
+<button type="submit">Delete </button>
+
+</form>
+
+<a th:href="@{/addstudents}">Add Students</a>
+
+<br><br>
+
+<a th:href="@{/viewstudents}">View Students</a>
+</body>
+</html>
